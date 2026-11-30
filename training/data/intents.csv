@@ -1,0 +1,93 @@
+text,intent
+where is my order,order_status
+can you tell me when my package will arrive,order_status
+my order hasn't shown up yet,order_status
+track my shipment please,order_status
+what's the delivery status of order 4521,order_status
+it's been a week and still no parcel,order_status
+has my order been shipped,order_status
+i want to know where my delivery is,order_status
+the tracking page hasn't updated in days,order_status
+when will my stuff get here,order_status
+is my order out for delivery today,order_status
+expected delivery date for my purchase,order_status
+order still says processing,order_status
+my courier hasn't come,order_status
+did you dispatch my order yet,order_status
+please cancel my order,cancel_order
+i don't want this order anymore,cancel_order
+cancel order 8812,cancel_order
+how do i cancel what i just bought,cancel_order
+i ordered the wrong size can i cancel,cancel_order
+stop my order before it ships,cancel_order
+i changed my mind cancel the purchase,cancel_order
+can the order be cancelled,cancel_order
+i placed a duplicate order please cancel one,cancel_order
+remove this order from my account,cancel_order
+i need to call off my order,cancel_order
+abort the order i placed this morning,cancel_order
+i want my money back,refund_request
+how long does a refund take,refund_request
+the refund hasn't reached my account,refund_request
+i returned the item but no refund yet,refund_request
+please refund me for the damaged product,refund_request
+can i get a refund for this,refund_request
+status of my refund,refund_request
+i was promised a refund last week,refund_request
+return this item and refund the amount,refund_request
+the product was broken i want a refund,refund_request
+when will i get the refund credited,refund_request
+refund to original payment method please,refund_request
+change my delivery address,change_address
+i moved and need to update my shipping address,change_address
+ship it to a different address,change_address
+wrong address on my order,change_address
+can i edit the address for order 3320,change_address
+update my pincode,change_address
+deliver to my office instead of home,change_address
+i entered the wrong house number,change_address
+how to modify shipping address after ordering,change_address
+add a new address to my account,change_address
+my card was charged twice,payment_issue
+payment failed but money got deducted,payment_issue
+upi payment is not going through,payment_issue
+i was billed the wrong amount,payment_issue
+my credit card got declined,payment_issue
+transaction failed please help,payment_issue
+there is an unknown charge on my statement,payment_issue
+the payment page keeps erroring out,payment_issue
+emi option not working at checkout,payment_issue
+money debited but order not placed,payment_issue
+why was i charged extra,payment_issue
+i can't log in to my account,account_login
+forgot my password,account_login
+reset my password please,account_login
+otp is not coming to my phone,account_login
+my account got locked,account_login
+i keep getting invalid credentials,account_login
+how do i change my registered email,account_login
+login page says session expired,account_login
+two factor code not working,account_login
+i can't sign in after the app update,account_login
+unlock my account,account_login
+is this phone available in blue,product_question
+does this laptop have a backlit keyboard,product_question
+what is the warranty on this product,product_question
+is the jacket waterproof,product_question
+what are the dimensions of this table,product_question
+does it come with a charger,product_question
+is this item back in stock,product_question
+which size should i buy,product_question
+is this compatible with iphone,product_question
+how much battery life does it have,product_question
+what material is this made of,product_question
+let me talk to a human,talk_to_agent
+connect me to customer care,talk_to_agent
+i want to speak to a real person,talk_to_agent
+transfer me to an agent,talk_to_agent
+this bot is not helping get me a person,talk_to_agent
+can i call someone,talk_to_agent
+agent please,talk_to_agent
+i need live support,talk_to_agent
+escalate this to a supervisor,talk_to_agent
+give me your customer support number,talk_to_agent
