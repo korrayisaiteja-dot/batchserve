@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+scikit-learn>=1.5
+numpy>=1.26
+joblib>=1.4
+prometheus-client>=0.20
